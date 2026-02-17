@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobHunt | Find Your Dream Job</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="fas fa-briefcase"></i> Job<span>Hunt</span></div>
+        <div class="search-bar">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Search by title, skill, or company">
+        </div>
+        <div class="user-profile">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile">
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="filters">
+            <h3>Job Type</h3>
+            <div class="filter-group">
+                <label><input type="checkbox" value="Full Time" checked> Full Time</label>
+                <label><input type="checkbox" value="Part Time" checked> Part Time</label>
+                <label><input type="checkbox" value="Remote" checked> Remote</label>
+                <label><input type="checkbox" value="Contract" checked> Contract</label>
+            </div>
+        </aside>
+
+        <div class="job-list" id="job-list">
+            </div>
+
+        <div class="job-details" id="job-details">
+            <div class="empty-state">Select a job to view details</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
